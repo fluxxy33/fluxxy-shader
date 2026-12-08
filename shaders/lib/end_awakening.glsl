@@ -15,7 +15,7 @@
 #define END_TWINKLING_STARS // Bright twinkling stars in the End sky.
 #define END_VOID_PULSE // The End slowly breathes: a faint violet pulse in the shadows.
 #define END_CHROMATIC_ABERRATION // Colour fringing at the screen edges in the End.
-#define NETHER_HEAT_HAZE // Heat shimmer distorts the view in the Nether.
+//#define NETHER_HEAT_HAZE // Heat shimmer distorts the view in the Nether. Off by default: the moving view can give headaches.
 #define NETHER_HEAT_HAZE_STRENGTH 1.0 // [0.25 0.5 0.75 1.0 1.5 2.0 3.0]
 #define NETHER_EMBERS // Glowing embers drift upwards in the Nether.
 #define DIMENSION_VIGNETTE // Tinted vignette: violet in the End, ember red in the Nether.

@@ -1,8 +1,8 @@
 # Fluxxy Shader (Chocapic13' Shaders edit)
 
 An edit of Bliss for Iris that works in vanilla or with the End Awakening mod. Every dimension gets
-its own look: a violet End with auroras and a nebula, a scorched Nether with heat haze and
-embers, and a warmer Overworld. When End Awakening is installed, its Dawn dimension also gets pastel
+its own look: a violet End with auroras and a nebula, a scorched Nether with rising embers
+(its heat haze is an option, off by default), and a warmer Overworld. When End Awakening is installed, its Dawn dimension also gets pastel
 light and pink and gold auroras (`world_dawn`). Options are under the "Fluxxy Shader" screen.
 
 Based on Bliss V2.1.2 by X0nk (https://github.com/X0nk/Bliss-Shader), itself an edit of
